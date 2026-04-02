@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+.env.production
+.env.local
+.eslintrc.cjs
+README.md
+Dockerfile
+.dockerignore
